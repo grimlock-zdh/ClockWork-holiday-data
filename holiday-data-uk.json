@@ -288,8 +288,8 @@
  "metadata": {
   "country": "uk",
   "countryName": "英国",
-  "lastUpdate": "2026-11-02",
-  "generatedAt": "2026-11-02T03:52:19Z",
+  "lastUpdate": "2026-12-07",
+  "generatedAt": "2026-12-07T05:42:48Z",
   "years": [
    2024,
    2030
@@ -299,12 +299,13 @@
    2025,
    2026,
    2027,
-   2028
+   2028,
+   2029
   ],
   "source": "GOV.UK Bank Holidays API（HM Government）",
   "sourceUrls": [
    "https://www.gov.uk/bank-holidays.json"
   ],
-  "note": "数据源：GOV.UK Bank Holidays 官方 JSON（England and Wales）。官方公布至 2028；其后按法定规则推算（Easter 算法），officialYears 不含预测年份。苏格兰/北爱尔兰另有当地假日，需分区支持时另行扩展。"
+  "note": "数据源：GOV.UK Bank Holidays 官方 JSON（England and Wales）。官方公布至 2029；其后按法定规则推算（Easter 算法），officialYears 不含预测年份。苏格兰/北爱尔兰另有当地假日，需分区支持时另行扩展。"
  }
 }
